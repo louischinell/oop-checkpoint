@@ -46,6 +46,7 @@ main {
   justify-content: center;
   margin-top: 30px;
   width: 70%;
+  gap: 2rem;
 }
 .card {
   padding: 5%;
